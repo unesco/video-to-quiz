@@ -1,0 +1,26 @@
+[tool.poetry]
+name = "video-to-llm"
+version = "0.1.0"
+description = "Video-to-LLM processing pipeline"
+authors = ["UNESCO Data & AI <dataai@unesco.org>"]
+readme = "README.md"
+packages = [{include = "src"}]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+ollama = "^0.5.3"
+opencv-python = "^4.12.0.88"
+moviepy = "^2.2.1"
+openai-whisper = "^20250625"
+python-dotenv = "^1.1.1"
+faster-whisper = "^1.2.0"
+pytest = "^8.4.1"
+rich = "^14.1.0"
+psutil = "^7.0.0"
+numpy = "^2.0.0"
+scipy = "^1.15.0"
+pydantic = "^2.11.7"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
